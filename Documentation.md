@@ -1,1 +1,1 @@
-Tutorial
+[Tutorial](https://github.com/panthernet/GraphX/wiki/Tutorial)
