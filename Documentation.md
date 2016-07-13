@@ -21,3 +21,5 @@
 [Zoom control tips](https://github.com/panthernet/GraphX/wiki/Zoom-control-tips)
 
 [Manual edge drawing](https://github.com/panthernet/GraphX/wiki/Manual-edge-drawing)
+
+[Odd vertex drag behavior](https://github.com/panthernet/GraphX/wiki/Odd-vertex-drag-behavior)
