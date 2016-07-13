@@ -9,3 +9,5 @@
 [Vertex dragging behavior](https://github.com/panthernet/GraphX/wiki/Vertex-dragging-behavior)
 
 [Saving and loading graphs](https://github.com/panthernet/GraphX/wiki/Saving-and-loading-graphs)
+
+[Managing graph states](https://github.com/panthernet/GraphX/wiki/Managing-graph-states)
