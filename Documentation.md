@@ -15,3 +15,5 @@
 [Edge endpoint coordinates and vertex shapes](https://github.com/panthernet/GraphX/wiki/Edge-endpoint-coordinates-and-vertex-shapes)
 
 [GraphArea class](https://github.com/panthernet/GraphX/wiki/GraphArea-class)
+
+[Performance VS Quality](https://github.com/panthernet/GraphX/wiki/Performance-VS-Quality)
