@@ -5,3 +5,5 @@
 [Using external calculation algorithms](https://github.com/panthernet/GraphX/wiki/Using-external-calculation-algorithms)
 
 [Controls highlighting and visibility manipulation](https://github.com/panthernet/GraphX/wiki/Controls-highlighting-and-visibility-manipulation)
+
+[Vertex dragging behavior](https://github.com/panthernet/GraphX/wiki/Vertex-dragging-behavior)
