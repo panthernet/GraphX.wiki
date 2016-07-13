@@ -19,3 +19,5 @@
 [Performance VS Quality](https://github.com/panthernet/GraphX/wiki/Performance-VS-Quality)
 
 [Zoom control tips](https://github.com/panthernet/GraphX/wiki/Zoom-control-tips)
+
+[Manual edge drawing](https://github.com/panthernet/GraphX/wiki/Manual-edge-drawing)
