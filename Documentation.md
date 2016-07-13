@@ -1,3 +1,5 @@
 [Tutorial](https://github.com/panthernet/GraphX/wiki/Tutorial)
 
 [Visual controls animation](https://github.com/panthernet/GraphX/wiki/Visual-controls-animation)
+
+[Using external calculation algorithms](https://github.com/panthernet/GraphX/wiki/Using-external-calculation-algorithms)
