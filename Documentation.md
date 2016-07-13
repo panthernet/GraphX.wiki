@@ -1,3 +1,5 @@
+Please check [GraphX Forums](http://panthernet.ru/forum/index.php/forum/16-documents-tutorials/) for additional documentation entries.
+
 [Tutorial](https://github.com/panthernet/GraphX/wiki/Tutorial)
 
 [Visual controls animation](https://github.com/panthernet/GraphX/wiki/Visual-controls-animation)
