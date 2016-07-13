@@ -13,3 +13,5 @@
 [Managing graph states](https://github.com/panthernet/GraphX/wiki/Managing-graph-states)
 
 [Edge endpoint coordinates and vertex shapes](https://github.com/panthernet/GraphX/wiki/Edge-endpoint-coordinates-and-vertex-shapes)
+
+[GraphArea class](https://github.com/panthernet/GraphX/wiki/GraphArea-class)
