@@ -17,3 +17,5 @@
 [GraphArea class](https://github.com/panthernet/GraphX/wiki/GraphArea-class)
 
 [Performance VS Quality](https://github.com/panthernet/GraphX/wiki/Performance-VS-Quality)
+
+[Zoom control tips](https://github.com/panthernet/GraphX/wiki/Zoom-control-tips)
