@@ -11,3 +11,5 @@
 [Saving and loading graphs](https://github.com/panthernet/GraphX/wiki/Saving-and-loading-graphs)
 
 [Managing graph states](https://github.com/panthernet/GraphX/wiki/Managing-graph-states)
+
+[Edge endpoint coordinates and vertex shapes](https://github.com/panthernet/GraphX/wiki/Edge-endpoint-coordinates-and-vertex-shapes)
