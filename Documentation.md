@@ -7,3 +7,5 @@
 [Controls highlighting and visibility manipulation](https://github.com/panthernet/GraphX/wiki/Controls-highlighting-and-visibility-manipulation)
 
 [Vertex dragging behavior](https://github.com/panthernet/GraphX/wiki/Vertex-dragging-behavior)
+
+[Saving and loading graphs](https://github.com/panthernet/GraphX/wiki/Saving-and-loading-graphs)
