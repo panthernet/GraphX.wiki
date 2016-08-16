@@ -1,4 +1,7 @@
 Please check [GraphX Forums](http://panthernet.ru/forum/index.php/forum/16-documents-tutorials/) for additional documentation entries.
+Also check our GraphX PRO version at <http://www.graphx.pro>
+
+Currently we have following docs for study:
 
 * [Tutorial](https://github.com/panthernet/GraphX/wiki/Tutorial)
 
